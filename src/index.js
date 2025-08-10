@@ -3,6 +3,10 @@ import ReactDOM from 'react-dom/client';
 import './index.css';
 import App from './App';
 import reportWebVitals from './reportWebVitals';
+import 'primereact/resources/themes/lara-light-blue/theme.css';  // Tema
+import 'primereact/resources/primereact.min.css';                // Estilos básicos
+import 'primeicons/primeicons.css';                              // Iconos
+
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
